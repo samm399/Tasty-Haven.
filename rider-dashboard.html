@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tasty Haven | Rider Dashboard</title>
+
+    <link rel="stylesheet" href="rider.css">
+</head>
+
+<body>
+
+    <header class="dashboard-header">
+        <div class="logo">TASTY HAVEN</div>
+        <div class="rider-welcome">
+            Welcome, <span id="riderName">Rider</span>
+        </div>
+        <button id="riderLogout">LOG OUT</button>
+    </header>
+
+    <main class="dashboard-container">
+
+        <section class="dashboard-title">
+            <h1>Rider Dashboard</h1>
+            <p>Manage your deliveries and earnings.</p>
+        </section>
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <span>Available Deliveries</span>
+                <h2 id="availableCount">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>My Deliveries</span>
+                <h2 id="activeCount">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>Completed Deliveries</span>
+                <h2 id="completedCount">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>Total Earnings</span>
+                <h2 id="totalEarnings">₦0</h2>
+            </div>
+
+        </section>
+
+                <!-- DAILY RIDER CHECKOUT -->
+
+        <section class="dashboard-section">
+            <h2>My Daily Work</h2>
+
+            <div class="stat-card">
+                <p>Today's Completed Deliveries</p>
+                <h2 id="todayDeliveries">0</h2>
+
+                <p>Different Customers Served</p>
+                <h2 id="todayCustomers">0</h2>
+
+                <p>Today's Earnings</p>
+                <h2 id="todayEarnings">₦0</h2>
+
+                <p id="checkoutStatus">
+                    You are currently on duty.
+                </p>
+
+                <button type="button" id="checkoutButton">
+                    CHECK OUT FOR TODAY
+                </button>
+            </div>
+        </section>
+
+        <section class="dashboard-section">
+            <h2>Available Deliveries</h2>
+            <div id="availableDeliveries">
+                <p>Loading available deliveries...</p>
+            </div>
+        </section>
+
+        <section class="dashboard-section">
+            <h2>My Active Deliveries</h2>
+            <div id="myDeliveries">
+                <p>No active deliveries yet.</p>
+            </div>
+        </section>
+
+        <section class="dashboard-section">
+            <h2>Delivery History</h2>
+            <div id="deliveryHistory">
+                <p>No completed deliveries yet.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <p id="dashboardMessage"></p>
+
+    <script type="module" src="rider.js"></script>
+
+</body>
+</html>
